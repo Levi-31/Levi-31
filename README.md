@@ -1,27 +1,102 @@
 <h1 align="center">Hi 👋, I'm Sarthak Shukla</h1>
-<h3 align="center">Hello, I'm Sarthak Shukla. Proficient in C++ programming, data structures, and algorithms, I'm now venturing into backend development. Currently, I'm immersed in mastering web technologies like django and django REST framework .  My aim is to fuse my coding skills with web development to create captivating online experiences. Looking forward to contributing my expertise to innovative tech projects. I have also keen interest in machine learning and data science .
-</h3>
+<h3 align="center">Backend Software Engineer building high-scale, reliable systems 🚀</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=levi-31&label=Profile%20views&color=0e75b6&style=flat" alt="levi-31" /> </p>
-
-- 👨‍💻 All of my projects are available at [https://github.com/Levi-31](https://github.com/Levi-31)
-
-- 📫 How to reach me **shuklasarthak045@gamil.com**
-
-- 📄 Know about my experiences [https://drive.google.com/drive/folders/1Nn_1kodW589Mv5Bk-wX1pXSn9ZpQ8usZ?usp=share_link](https://drive.google.com/drive/folders/1Nn_1kodW589Mv5Bk-wX1pXSn9ZpQ8usZ?usp=share_link)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/sarthak007_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sarthak007_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sarthak-shukla-5723561b7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sarthak-shukla-5723561b7" height="30" width="40" /></a>
-<a href="https://instagram.com/sarthaks_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sarthaks_" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sarthaks_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sarthaks_" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/levi_31" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="levi_31" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/levii_31" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="levii_31" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/shuklasarthak045" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="shuklasarthak045" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/Levi-31">
+    <img src="https://komarev.com/ghpvc/?username=levi-31&label=Profile%20views&color=0e75b6&style=flat" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=levi-31&show_icons=true&locale=en&layout=compact" alt="levi-31" /></p>
+## 🧠 About Me
+
+- 💻 Backend Engineer with experience building **high-scale fintech systems (FASTag, BBPS, Used Cars)**
+- ⚡ Improved system reliability from **2.5% → 0.5% failure rate**
+- 📈 Designed systems handling **1000+ daily leads** & **100K+ active users**
+- 🧩 Strong in **DSA (1000+ problems, 1755 rating)** + system design
+- 🛠️ Focused on **scalable architecture, fault tolerance & performance**
+- 🌱 Currently exploring **distributed systems & AI/LLMs**
+
+---
+
+## ⚙️ Tech Stack
+
+### 💻 Languages
+`Python` `C++` `Java` `JavaScript`
+
+### 🧱 Backend & Frameworks
+`Django REST Framework` `Node.js` `Express.js`
+
+### 🗄️ Databases & Storage
+`MySQL` `Redis` `ElasticSearch`
+
+### ☁️ DevOps & Cloud
+`Docker` `Kubernetes` `GCP` `Linode`
+
+### 🔄 Messaging & Streaming
+`Apache Kafka`
+
+### 📊 Observability & Tools
+`Prometheus` `Grafana` `Kibana` `New Relic` `Postman` `Git`
+
+---
+
+## 💼 Experience
+
+### 🏢 Software Development Engineer — PARK+
+**June 2024 – Present**
+
+- Built backend systems for **Used Car platform (1000+ daily leads)**
+- Reduced FASTag failures using **circuit breakers & fallbacks**
+- Designed **renewal pipelines & retention systems (100K+ users)**
+- Led **GCP → Linode migration with zero downtime**
+- Built **PAN Fetch service → improved KYC accuracy by 40%**
+- Developed **internal dashboards → +25% operational efficiency**
+
+---
+
+### 🏢 SDE Intern — PARK+
+**Jan 2024 – June 2024**
+
+- Built **notification system (WhatsApp + In-App) using Kafka**
+- Increased BBPS engagement by **30%**
+- Integrated multiple **banking & billing systems with retries & monitoring**
+
+---
+
+## 🚀 Projects
+
+### 🔗 CodePlat — Real-Time Collaborative Code Editor
+- Built using **Node.js, WebSockets, Socket.io**
+- Supports **multi-user real-time editing**
+- Handles **state consistency & concurrency**
+
+👉 https://github.com/Levi-31/CodePlat
+
+---
+
+## 🏆 Achievements
+
+- 🧠 Solved **1000+ DSA problems (LeetCode Rating: 1755)**
+- 🥇 **2× Employee of the Month**, **Ace of the Quarter @ PARK+**
+- 🚀 Delivered **15+ production backend features with 99.5% uptime**
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://linkedin.com/in/sarthak-shukla-5723561b7" target="blank">LinkedIn</a> •
+<a href="https://twitter.com/sarthak007_" target="blank">Twitter</a> •
+<a href="https://www.leetcode.com/levii_31" target="blank">LeetCode</a> •
+<a href="https://codeforces.com/profile/levi_31" target="blank">Codeforces</a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=levi-31" />
+</p>
